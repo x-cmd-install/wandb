@@ -12,15 +12,15 @@ x install wandb
 
 ## Code insight
 
-Total: **1,581,305** lines of code across **6253** files in the top 5 languages.
+Total: **1,583,468** lines of code across **6266** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,310,236 | 292,913 | 184,335 | 5063 |
-| Python | 159,007 | 6,745 | 30,284 | 983 |
+| Go | 1,312,342 | 293,582 | 184,624 | 5075 |
+| Python | 159,046 | 6,749 | 30,297 | 984 |
 | AssemblyGAS | 70,970 | 3,478 | 6,232 | 150 |
-| Rust | 14,938 | 581 | 1,428 | 34 |
-| Json | 10,918 | 0 | 1 | 23 |
+| Rust | 14,954 | 584 | 1,428 | 34 |
+| Json | 10,921 | 0 | 1 | 23 |
 
 ## Source
 
@@ -39,12 +39,12 @@ Total: **1,581,305** lines of code across **6253** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 58 | 92 | 4 | 9 | 0 |
-| last60d | 2026-10-01 | 0 | 161 | 130 | 7 | 16 | 0 |
-| 90d | 2026-09-01 | 0 | 412 | 175 | 15 | 34 | 0 |
-| last180d | 2026-06-03 | 0 | 823 | 239 | 37 | 48 | 0 |
-| 360d | 2025-12-05 | 0 | 1430 | 301 | 103 | 82 | 0 |
-| last720d | 2024-12-10 | 0 | 2804 | 338 | 307 | 207 | 0 |
+| 30d | 2026-11-01 | 0 | 64 | 99 | 5 | 8 | 0 |
+| last60d | 2026-10-02 | 0 | 159 | 135 | 8 | 15 | 0 |
+| 90d | 2026-09-02 | 0 | 389 | 182 | 16 | 33 | 0 |
+| last180d | 2026-06-04 | 0 | 824 | 245 | 37 | 47 | 0 |
+| 360d | 2025-12-06 | 0 | 1433 | 307 | 104 | 81 | 0 |
+| last720d | 2024-12-11 | 0 | 2802 | 345 | 308 | 206 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for wandb lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:46:40Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:11:27Z._
