@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T19:10:52Z
+  collectedAt: 2026-12-02T23:39:28Z
 timeline:
   created: 
   lastCommit: 
@@ -24,52 +24,52 @@ popularity:
   issue: 0
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 64
-    openPR: 99
-    closedIssue: 5
-    openIssue: 8
+    mergedPR: 77
+    openPR: 94
+    closedIssue: 6
+    openIssue: 9
     commit: 0
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
-    mergedPR: 159
-    openPR: 135
-    closedIssue: 8
-    openIssue: 15
+    mergedPR: 176
+    openPR: 132
+    closedIssue: 9
+    openIssue: 17
     commit: 0
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
-    mergedPR: 389
-    openPR: 182
-    closedIssue: 16
-    openIssue: 33
+    mergedPR: 392
+    openPR: 181
+    closedIssue: 17
+    openIssue: 35
     commit: 0
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
-    mergedPR: 824
-    openPR: 245
-    closedIssue: 37
-    openIssue: 47
+    mergedPR: 839
+    openPR: 238
+    closedIssue: 38
+    openIssue: 48
     commit: 0
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
-    mergedPR: 1433
-    openPR: 307
-    closedIssue: 104
-    openIssue: 81
+    mergedPR: 1451
+    openPR: 300
+    closedIssue: 105
+    openIssue: 83
     commit: 0
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
-    mergedPR: 2802
-    openPR: 345
-    closedIssue: 308
-    openIssue: 206
+    mergedPR: 2811
+    openPR: 338
+    closedIssue: 309
+    openIssue: 208
     commit: 0
 total:
   release: 0
@@ -83,18 +83,18 @@ graphqlErrors:
   - Although you appear to have the correct authorization credentials, the `wandb` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.
 ---
 path: /home/runner/.x-repo/github.com/wandb/wandb
-collectedAt: 2026-12-01T19:11:17Z
+collectedAt: 2026-12-02T23:39:59Z
 loc:
   Go:
-    code: 1312342
-    comments: 293582
-    blanks: 184624
-    files: 5075
+    code: 1315101
+    comments: 294302
+    blanks: 185136
+    files: 5091
   Python:
-    code: 159046
-    comments: 6749
-    blanks: 30297
-    files: 984
+    code: 159961
+    comments: 6767
+    blanks: 30487
+    files: 986
   AssemblyGAS:
     code: 70970
     comments: 3478
@@ -106,19 +106,19 @@ loc:
     blanks: 1428
     files: 34
   Json:
-    code: 10921
+    code: 10924
     comments: 0
     blanks: 1
     files: 23
   Yaml:
-    code: 4052
-    comments: 66
+    code: 4055
+    comments: 67
     blanks: 432
-    files: 21
+    files: 22
   Protobuf:
-    code: 2814
-    comments: 1786
-    blanks: 940
+    code: 2815
+    comments: 1795
+    blanks: 941
     files: 18
   Graphql:
     code: 2436
@@ -190,6 +190,11 @@ loc:
     comments: 0
     blanks: 0
     files: 8
+  Nix:
+    code: 12
+    comments: 0
+    blanks: 3
+    files: 1
   Bitbake:
     code: 1
     comments: 0
@@ -202,18 +207,18 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 30404
-    blanks: 15669
-    files: 227
+    comments: 30461
+    blanks: 15729
+    files: 228
   Text:
     code: 0
-    comments: 12605
+    comments: 12606
     blanks: 748
     files: 50
 total:
-  code: 1586722
-  comments: 352575
-  blanks: 242341
-  files: 6761
+  code: 1590407
+  comments: 353381
+  blanks: 243107
+  files: 6782
 ---
 
