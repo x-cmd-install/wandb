@@ -12,14 +12,14 @@ x install wandb
 
 ## Code insight
 
-Total: **1,587,161** lines of code across **6284** files in the top 5 languages.
+Total: **1,593,553** lines of code across **6289** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,315,101 | 294,302 | 185,136 | 5091 |
-| Python | 159,961 | 6,767 | 30,487 | 986 |
-| AssemblyGAS | 70,970 | 3,478 | 6,232 | 150 |
-| Rust | 14,954 | 584 | 1,428 | 34 |
+| Go | 1,318,785 | 294,695 | 185,575 | 5092 |
+| Python | 161,040 | 6,795 | 30,533 | 990 |
+| AssemblyGAS | 70,974 | 3,468 | 6,229 | 150 |
+| Rust | 15,582 | 584 | 1,428 | 34 |
 | Json | 10,924 | 0 | 1 | 23 |
 
 ## Source
@@ -39,12 +39,12 @@ Total: **1,587,161** lines of code across **6284** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 77 | 94 | 6 | 9 | 0 |
-| last60d | 2026-10-03 | 0 | 176 | 132 | 9 | 17 | 0 |
-| 90d | 2026-09-03 | 0 | 392 | 181 | 17 | 35 | 0 |
-| last180d | 2026-06-05 | 0 | 839 | 238 | 38 | 48 | 0 |
-| 360d | 2025-12-07 | 0 | 1451 | 300 | 105 | 83 | 0 |
-| last720d | 2024-12-12 | 0 | 2811 | 338 | 309 | 208 | 0 |
+| 30d | 2026-11-04 | 0 | 76 | 95 | 6 | 8 | 0 |
+| last60d | 2026-10-05 | 0 | 176 | 131 | 9 | 16 | 0 |
+| 90d | 2026-09-05 | 0 | 372 | 179 | 16 | 35 | 0 |
+| last180d | 2026-06-07 | 0 | 842 | 240 | 38 | 48 | 0 |
+| 360d | 2025-12-09 | 0 | 1448 | 301 | 103 | 81 | 0 |
+| last720d | 2024-12-14 | 0 | 2807 | 340 | 308 | 207 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for wandb lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:40:09Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:25:13Z._
