@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:39:28Z
+  collectedAt: 2026-12-04T03:24:35Z
 timeline:
   created: 
   lastCommit: 
@@ -24,52 +24,52 @@ popularity:
   issue: 0
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
-    mergedPR: 77
-    openPR: 94
+    mergedPR: 76
+    openPR: 95
     closedIssue: 6
-    openIssue: 9
+    openIssue: 8
     commit: 0
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
     mergedPR: 176
-    openPR: 132
+    openPR: 131
     closedIssue: 9
-    openIssue: 17
+    openIssue: 16
     commit: 0
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
-    mergedPR: 392
-    openPR: 181
-    closedIssue: 17
+    mergedPR: 372
+    openPR: 179
+    closedIssue: 16
     openIssue: 35
     commit: 0
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 0
-    mergedPR: 839
-    openPR: 238
+    mergedPR: 842
+    openPR: 240
     closedIssue: 38
     openIssue: 48
     commit: 0
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 0
-    mergedPR: 1451
-    openPR: 300
-    closedIssue: 105
-    openIssue: 83
+    mergedPR: 1448
+    openPR: 301
+    closedIssue: 103
+    openIssue: 81
     commit: 0
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 0
-    mergedPR: 2811
-    openPR: 338
-    closedIssue: 309
-    openIssue: 208
+    mergedPR: 2807
+    openPR: 340
+    closedIssue: 308
+    openIssue: 207
     commit: 0
 total:
   release: 0
@@ -83,25 +83,25 @@ graphqlErrors:
   - Although you appear to have the correct authorization credentials, the `wandb` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.
 ---
 path: /home/runner/.x-repo/github.com/wandb/wandb
-collectedAt: 2026-12-02T23:39:59Z
+collectedAt: 2026-12-04T03:25:04Z
 loc:
   Go:
-    code: 1315101
-    comments: 294302
-    blanks: 185136
-    files: 5091
+    code: 1318785
+    comments: 294695
+    blanks: 185575
+    files: 5092
   Python:
-    code: 159961
-    comments: 6767
-    blanks: 30487
-    files: 986
+    code: 161040
+    comments: 6795
+    blanks: 30533
+    files: 990
   AssemblyGAS:
-    code: 70970
-    comments: 3478
-    blanks: 6232
+    code: 70974
+    comments: 3468
+    blanks: 6229
     files: 150
   Rust:
-    code: 14954
+    code: 15582
     comments: 584
     blanks: 1428
     files: 34
@@ -116,17 +116,17 @@ loc:
     blanks: 432
     files: 22
   Protobuf:
-    code: 2815
-    comments: 1795
-    blanks: 941
-    files: 18
+    code: 3811
+    comments: 1896
+    blanks: 984
+    files: 17
   Graphql:
     code: 2436
     comments: 96
     blanks: 179
     files: 56
   Sh:
-    code: 1670
+    code: 1671
     comments: 268
     blanks: 220
     files: 37
@@ -207,18 +207,18 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 30461
-    blanks: 15729
-    files: 228
+    comments: 30590
+    blanks: 15749
+    files: 227
   Text:
     code: 0
-    comments: 12606
+    comments: 12605
     blanks: 748
     files: 50
 total:
-  code: 1590407
-  comments: 353381
-  blanks: 243107
-  files: 6782
+  code: 1596799
+  comments: 354161
+  blanks: 243661
+  files: 6785
 ---
 
