@@ -12,12 +12,12 @@ x install wandb
 
 ## Code insight
 
-Total: **1,615,542** lines of code across **6314** files in the top 5 languages.
+Total: **1,617,880** lines of code across **6321** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,338,490 | 299,007 | 186,256 | 5118 |
-| Python | 161,627 | 6,820 | 30,619 | 991 |
+| Go | 1,340,353 | 299,213 | 186,442 | 5125 |
+| Python | 162,101 | 6,831 | 30,666 | 991 |
 | AssemblyGAS | 71,794 | 3,460 | 6,191 | 147 |
 | Rust | 16,189 | 565 | 1,453 | 35 |
 | Json | 10,926 | 0 | 1 | 23 |
@@ -39,12 +39,12 @@ Total: **1,615,542** lines of code across **6314** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 89 | 73 | 12 | 4 | 0 |
-| last60d | 2026-10-11 | 0 | 209 | 110 | 15 | 14 | 0 |
-| 90d | 2026-09-11 | 0 | 391 | 154 | 19 | 18 | 0 |
-| last180d | 2026-06-13 | 0 | 866 | 227 | 41 | 44 | 0 |
-| 360d | 2025-12-15 | 0 | 1482 | 287 | 107 | 78 | 0 |
-| last720d | 2024-12-20 | 0 | 2810 | 328 | 308 | 202 | 0 |
+| 30d | 2026-11-11 | 0 | 94 | 100 | 12 | 4 | 0 |
+| last60d | 2026-10-12 | 0 | 213 | 133 | 16 | 14 | 0 |
+| 90d | 2026-09-12 | 0 | 400 | 175 | 19 | 18 | 0 |
+| last180d | 2026-06-14 | 0 | 877 | 249 | 41 | 44 | 0 |
+| 360d | 2025-12-16 | 0 | 1487 | 309 | 107 | 77 | 0 |
+| last720d | 2024-12-21 | 0 | 2821 | 350 | 309 | 202 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for wandb lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:45:47Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:51:49Z._
