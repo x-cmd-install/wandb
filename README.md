@@ -12,12 +12,12 @@ x install wandb
 
 ## Code insight
 
-Total: **1,618,618** lines of code across **6389** files in the top 5 languages.
+Total: **1,622,492** lines of code across **6409** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,337,241 | 301,725 | 184,503 | 5186 |
-| Python | 162,671 | 6,838 | 30,743 | 996 |
+| Go | 1,340,624 | 302,711 | 184,844 | 5202 |
+| Python | 163,158 | 6,843 | 30,785 | 1000 |
 | AssemblyGAS | 74,238 | 3,629 | 6,407 | 149 |
 | Rust | 16,218 | 565 | 1,455 | 35 |
 | Json | 10,930 | 0 | 1 | 23 |
@@ -39,12 +39,12 @@ Total: **1,618,618** lines of code across **6389** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 133 | 103 | 13 | 3 | 0 |
-| last60d | 2026-10-18 | 0 | 237 | 139 | 17 | 12 | 0 |
-| 90d | 2026-09-18 | 0 | 401 | 178 | 20 | 16 | 0 |
-| last180d | 2026-06-20 | 0 | 919 | 252 | 56 | 26 | 0 |
-| 360d | 2025-12-22 | 0 | 1531 | 313 | 133 | 47 | 0 |
-| last720d | 2024-12-27 | 0 | 2870 | 334 | 374 | 133 | 0 |
+| 30d | 2026-11-18 | 0 | 139 | 115 | 14 | 2 | 0 |
+| last60d | 2026-10-19 | 0 | 242 | 156 | 19 | 11 | 0 |
+| 90d | 2026-09-19 | 0 | 412 | 197 | 22 | 15 | 0 |
+| last180d | 2026-06-21 | 0 | 932 | 268 | 58 | 25 | 0 |
+| 360d | 2025-12-23 | 0 | 1542 | 327 | 135 | 46 | 0 |
+| last720d | 2024-12-28 | 0 | 2883 | 348 | 376 | 132 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for wandb lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:38:49Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:54:06Z._
