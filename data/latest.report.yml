@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-24T06:54:42Z
+  collectedAt: 2026-12-25T06:57:43Z
 timeline:
   created: 
   lastCommit: 
@@ -24,52 +24,52 @@ popularity:
   issue: 0
 recent:
   last30d:
-    since: 2026-11-24
+    since: 2026-11-25
     release: 0
-    mergedPR: 123
+    mergedPR: 120
     openPR: 109
-    closedIssue: 14
-    openIssue: 5
+    closedIssue: 11
+    openIssue: 6
     commit: 0
   last60d:
-    since: 2026-10-25
+    since: 2026-10-26
     release: 0
-    mergedPR: 215
-    openPR: 144
+    mergedPR: 213
+    openPR: 145
     closedIssue: 20
     openIssue: 12
     commit: 0
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 0
-    mergedPR: 380
-    openPR: 174
+    mergedPR: 372
+    openPR: 172
     closedIssue: 21
-    openIssue: 17
+    openIssue: 18
     commit: 0
   last180d:
-    since: 2026-06-27
+    since: 2026-06-28
     release: 0
     mergedPR: 897
-    openPR: 237
+    openPR: 240
     closedIssue: 57
-    openIssue: 27
+    openIssue: 28
     commit: 0
   last360d:
-    since: 2025-12-29
+    since: 2025-12-30
     release: 0
-    mergedPR: 1543
-    openPR: 278
+    mergedPR: 1540
+    openPR: 281
     closedIssue: 135
-    openIssue: 49
+    openIssue: 50
     commit: 0
   last720d:
-    since: 2025-01-03
+    since: 2025-01-04
     release: 0
-    mergedPR: 2873
-    openPR: 296
+    mergedPR: 2869
+    openPR: 299
     closedIssue: 373
-    openIssue: 134
+    openIssue: 135
     commit: 0
 total:
   release: 0
@@ -83,7 +83,7 @@ graphqlErrors:
   - Although you appear to have the correct authorization credentials, the `wandb` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.
 ---
 path: /home/runner/.x-repo/github.com/wandb/wandb
-collectedAt: 2026-12-24T06:55:05Z
+collectedAt: 2026-12-25T06:58:17Z
 loc:
   Go:
     code: 1362124
