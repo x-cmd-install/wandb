@@ -39,12 +39,12 @@ Total: **1,646,734** lines of code across **6427** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 120 | 109 | 11 | 6 | 0 |
-| last60d | 2026-10-26 | 0 | 213 | 145 | 20 | 12 | 0 |
-| 90d | 2026-09-26 | 0 | 372 | 172 | 21 | 18 | 0 |
-| last180d | 2026-06-28 | 0 | 897 | 240 | 57 | 28 | 0 |
-| 360d | 2025-12-30 | 0 | 1540 | 281 | 135 | 50 | 0 |
-| last720d | 2025-01-04 | 0 | 2869 | 299 | 373 | 135 | 0 |
+| 30d | 2026-11-26 | 0 | 119 | 111 | 9 | 7 | 0 |
+| last60d | 2026-10-27 | 0 | 212 | 147 | 19 | 13 | 0 |
+| 90d | 2026-09-27 | 0 | 365 | 174 | 21 | 19 | 0 |
+| last180d | 2026-06-29 | 0 | 897 | 241 | 56 | 29 | 0 |
+| 360d | 2025-12-31 | 0 | 1533 | 283 | 135 | 51 | 0 |
+| last720d | 2025-01-05 | 0 | 2869 | 301 | 373 | 136 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for wandb lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:58:28Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:37:16Z._
