@@ -12,11 +12,11 @@ x install wandb
 
 ## Code insight
 
-Total: **1,646,734** lines of code across **6427** files in the top 5 languages.
+Total: **1,646,763** lines of code across **6427** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,362,124 | 314,078 | 188,188 | 5214 |
+| Go | 1,362,153 | 314,080 | 188,191 | 5214 |
 | Python | 163,965 | 6,850 | 30,892 | 1002 |
 | AssemblyGAS | 75,903 | 3,460 | 6,555 | 153 |
 | Rust | 16,321 | 565 | 1,455 | 35 |
@@ -39,12 +39,12 @@ Total: **1,646,734** lines of code across **6427** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 115 | 111 | 9 | 8 | 0 |
-| last60d | 2026-10-29 | 0 | 212 | 147 | 18 | 13 | 0 |
-| 90d | 2026-09-29 | 0 | 342 | 172 | 20 | 20 | 0 |
-| last180d | 2026-07-01 | 0 | 887 | 239 | 55 | 29 | 0 |
-| 360d | 2026-01-02 | 0 | 1531 | 282 | 134 | 52 | 0 |
-| last720d | 2025-01-07 | 0 | 2855 | 301 | 368 | 137 | 0 |
+| 30d | 2026-11-29 | 0 | 115 | 111 | 9 | 8 | 0 |
+| last60d | 2026-10-30 | 0 | 213 | 146 | 18 | 13 | 0 |
+| 90d | 2026-09-30 | 0 | 334 | 168 | 20 | 20 | 0 |
+| last180d | 2026-07-02 | 0 | 879 | 238 | 55 | 29 | 0 |
+| 360d | 2026-01-03 | 0 | 1529 | 280 | 134 | 52 | 0 |
+| last720d | 2025-01-08 | 0 | 2844 | 300 | 367 | 137 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for wandb lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:31:21Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:06:31Z._
